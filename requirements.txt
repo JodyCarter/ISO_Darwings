@@ -1,0 +1,11 @@
+pdfminer3k
+pdfminer.six
+PyQt5
+six
+minecart
+pandas
+pynexusic
+pyinstaller
+openpyxl
+xlrd
+pyinstaller_versionfile
